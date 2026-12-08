@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**congthanhhh/congthanhhh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Thanhh 👋
 
-Here are some ideas to get you started:
+I build web applications with **TypeScript, JavaScript, and Java**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub](https://img.shields.io/badge/GitHub-congthanhhh-181717?style=flat&logo=github)](https://github.com/congthanhhh)
+
+</div>
+
+## About
+
+Full-stack development, practical projects, and learning by building.
+
+## Tech
+
+`TypeScript` · `JavaScript` · `Java` · `React` · `Spring Boot`
+
+## Featured projects
+
+- [Auction](https://github.com/congthanhhh/auction-fe) — auction app frontend, with [server](https://github.com/congthanhhh/auction-server) and [client](https://github.com/congthanhhh/auction-client)
+- [MangaDex](https://github.com/congthanhhh/mangadex) — a TypeScript project
+- [Flashcard Dictionary](https://github.com/congthanhhh/flashcard-dictionary) — a JavaScript project
+
+---
+
+<div align="center">
+
+Thanks for stopping by!
+
+</div>
