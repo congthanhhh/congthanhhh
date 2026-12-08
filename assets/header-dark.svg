@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-label="Thanhh. Developer. Personal projects live here.">
+  <style>
+    .name { font: 700 64px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #F0F6FC; letter-spacing: -2px; }
+    .line { font: 400 16px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; fill: #9198A1; }
+    .cursor { fill: #8B8FD9; animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <text x="24" y="92" class="name">Thanhh</text>
+  <rect x="28" y="116" width="40" height="3" rx="1.5" fill="#8B8FD9"/>
+  <text x="24" y="160" class="line">Developer. Personal projects live here. <tspan class="cursor">▍</tspan></text>
+</svg>
